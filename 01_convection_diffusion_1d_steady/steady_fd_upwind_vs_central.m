@@ -240,8 +240,9 @@ legend('Upwind', 'Central Difference');
 title('Convergence Study: Error at x= \pi vs grid spacing h');
 
 % Estimate and print order of accuracy
-p_up = polyfit((dx_values),(errors_up), 1);
-p_cd = polyfit((dx_values),(errors_cd), 1);
+% (slope of the log-log fit = observed order of accuracy)
+p_up = polyfit(log(dx_values), log(errors_up), 1);
+p_cd = polyfit(log(dx_values), log(errors_cd), 1);
 fprintf('Estimated order of accuracy:\n');
 fprintf('  Upwind: %.2f (expected ~1)\n', p_up(1));
 fprintf('  Central: %.2f (expected ~2)\n', p_cd(1));

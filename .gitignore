@@ -1,0 +1,16 @@
+# MATLAB / Octave autosave and backup files
+*.asv
+*.m~
+octave-workspace
+
+# Generated outputs (input .mat files are tracked explicitly)
+*.mat
+!03_convection_diffusion_2d_rk3/infile_2D_condiff_var.mat
+!04_navier_stokes_projection/infile_channel.mat
+!04_navier_stokes_projection/infile_shear.mat
+!04_navier_stokes_projection/gs_stats.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
